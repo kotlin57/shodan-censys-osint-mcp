@@ -1,0 +1,7 @@
+{
+  "package": "shodan-censys-osint-mcp",
+  "target": "Shodan & Censys Host Intelligence & CVE Lookup MCP Server",
+  "version": "v2.4.0",
+  "arch": "x86_64",
+  "salt": "6bb0a5"
+}
